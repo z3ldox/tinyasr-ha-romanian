@@ -1,8 +1,4 @@
 # Words and names to favour, one per line: devices, rooms, scenes.
-Spooky
-Micky
-Ova
-Ovidiu
 dormitor
 bucatarie
 sufragerie
