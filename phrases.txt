@@ -1,0 +1,23 @@
+# Words and names to favour, one per line: devices, rooms, scenes.
+Spooky
+Micky
+Ova
+Ovidiu
+dormitor
+bucatarie
+sufragerie
+hol
+balcon
+baie
+plafoniera
+lumina
+lumini
+priza
+televizor
+termostat
+purificator
+ventilator
+frigider
+congelator
+camera
+birou
