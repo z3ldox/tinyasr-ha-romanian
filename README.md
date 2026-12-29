@@ -89,7 +89,7 @@ listening on 0.0.0.0:10300; languages: ro, sq; default: ro; threads: 4; beam: 4;
 
 ---
 
-## Capcane întâlnite (pe pielea noastră)
+## Capcane întâlnite
 
 - **Portul 10300 poate fi ocupat** de `wyoming-faster-whisper` (add-on-ul clasic).
   Verifică: `ss -tulpn | grep 10300`. Dacă e luat, oprește-l
